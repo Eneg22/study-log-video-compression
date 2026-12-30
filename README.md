@@ -26,7 +26,8 @@ In this project, I will learn...
 - OS : Macbook Air Apple Silicon M3
 - Check Monitor : Macbook Air Monitor
 - Check Browser : Google Chrome
-- Sources : [Netflix El Fuente "Food Market"](https://media.xiph.org/video/derf/) 
+- Sources : [AMIRA Sample Footage](https://next.frame.io/share/915cb59f-5596-4822-b3f3-f9f6ed34f372/) / [ALEXA Mini LF Footage](https://next.frame.io/share/005ff88d-0433-4ce2-bd93-ad94628b1de0/)
+
 
 ## Constant 
 - Max rendering quality : ON
